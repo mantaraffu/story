@@ -1,0 +1,14 @@
+# Environment
+.env
+
+# Generated data
+story.json
+
+# Telethon session
+story_bot_session.session
+story_bot_session.session-journal
+
+# Python
+__pycache__/
+venv/
+*.pyc
