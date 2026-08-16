@@ -7,14 +7,14 @@ ESP32 → Telegram → Vision AI → First-person narrative.
 1. **ESP32** takes a photo and sends it to a Telegram bot
 2. **Telethon** intercepts the photo in real time
 3. **Vision pipeline** (Gemini → Groq → OpenRouter) analyzes the image
-4. **LLM** generates the next paragraph of the story in first person, Mark Fisher style
+4. **LLM** generates the next paragraph of the story in first person
 5. **story.json** is updated with the new paragraph
 6. **Telegram** receives the story
 
 ## Style
 
 - First-person diary entry
-- Disillusioned, melancholic, inspired by Mark Fisher
+- Disillusioned, melancholic
 - Time of day emerges naturally from the scene (light, shadows, context)
 - Continuous narrative, no chapter numbers
 
